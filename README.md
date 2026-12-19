@@ -1,6 +1,6 @@
 # Reinforcement Learning Maze Agent
 
-A Unity ML-Agents project where an agent learns to find its way out of a maze through trial and error.
+A Unity ML-Agents project where an agent learns to find its way out of a maze through trial and error. Built by Amaan Memon and Azish Ahmad Khan.
 
 [Watch the training demo (55 s)](media/maze-agent.mp4)
 
